@@ -1,13 +1,13 @@
-# Redmark Releases
+# Renn Releases
 
-Public macOS releases for **[Redmark](https://tryredmark.dev)** — local-first visual context & memory for AI coding agents on macOS.
+Public macOS releases for **[Renn](https://tryrenn.dev)** — local-first visual context & memory for AI coding agents on macOS.
 
 ## Download
 
 - **Latest macOS build (Apple Silicon, macOS 14+):**
-  [Download Redmark.dmg](https://github.com/saisharan221/redmark-releases/releases/latest/download/Redmark.dmg)
+  [Download Renn.dmg](https://github.com/saisharan221/renn-releases/releases/latest/download/Renn.dmg)
 - **All releases & SHA-256 checksums:**
-  [GitHub Releases](https://github.com/saisharan221/redmark-releases/releases)
+  [GitHub Releases](https://github.com/saisharan221/renn-releases/releases)
 
 ## Verify Checksum
 
