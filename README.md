@@ -1,13 +1,13 @@
-# Nit Releases
+# Redmark Releases
 
-Public macOS releases for **[Nit](https://trynit.app)** — local-first voice + screen-sketching QA for macOS.
+Public macOS releases for **[Redmark](https://tryredmark.dev)** — local-first visual context & memory for AI coding agents on macOS.
 
 ## Download
 
 - **Latest macOS build (Apple Silicon, macOS 14+):**
-  [Download Nit.dmg](https://github.com/saisharan221/nit-releases/releases/latest/download/Nit.dmg)
+  [Download Redmark.dmg](https://github.com/saisharan221/redmark-releases/releases/latest/download/Redmark.dmg)
 - **All releases & SHA-256 checksums:**
-  [GitHub Releases](https://github.com/saisharan221/nit-releases/releases)
+  [GitHub Releases](https://github.com/saisharan221/redmark-releases/releases)
 
 ## Verify Checksum
 
